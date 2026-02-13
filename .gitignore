@@ -1,0 +1,9 @@
+# Ignore the database (so your local data stays private)
+fitness_log.db
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
